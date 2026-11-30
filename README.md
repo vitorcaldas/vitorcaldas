@@ -1,9 +1,7 @@
 
  👋 Hello!
 
-- Eu sou Vitor Caldas, cientista de dados.
-
-- Desenvolvedor em ciência de dados com foco em de transformar dados brutos em insights estratégicos e soluções de negócios inteligentes.
+Sou Vitor Caldas, formado como tecnólogo em Análise e Desenvolvimento de Sistemas pela Estácio e fiz curso recente em Ciência de Dados pela Alura, com foco em transformar dados brutos em análises práticas e visualizações que ajudem na tomada de decisão de negócio. Faço projetos principalmente com Python, SQL e machine learning, e venho consolidando minha prática por meio de projetos no GitHub. Além da parte técnica, tenho experiência em trabalho voluntário internacional na AIESEC, no México, onde eu colaborei em projetos comunitários e desenvolvimento de liderança, reforçando o trabalho em equipe, pensamento crítico e resolução de problemas
 
 Linguagens:
 
